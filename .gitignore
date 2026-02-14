@@ -1,0 +1,14 @@
+# Ignoră foldere inutile
+__pycache__/
+.idea/
+venv/
+.pytest_cache/
+*.pyc
+*.pyo
+*.pyd
+*.spec
+*.build/
+*.dist/
+*.dll
+*.exe
+capturi/
